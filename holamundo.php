@@ -7,3 +7,4 @@ echo "Iniciando sistema";
     <tr><td>Lucas</td><td>12</td></tr>
     <tr><td>Donald</td><td>15</td></tr>
 </table>
+<footer>direccion</footer>
